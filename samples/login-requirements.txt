@@ -1,0 +1,27 @@
+# Requirement collection from RAD scenario importAndExportCollection.
+# Requirements are separated by blank lines; lines that start with # are comments.
+# REQ 4 and REQ 6 are defective on purpose.
+
+As a registered user, I want to log in with my e-mail and password, so that I can access my dashboard.
+
+When the user requests a password reset, the system shall send a reset link to the registered e-mail address.
+
+While the session is active, the system shall display the name of the user.
+
+Login should be fast and nice.
+
+As an administrator, I want to disable user accounts, so that former employees cannot access the system.
+
+When the user clicks Save, the system shall.
+
+If the user enters an invalid password three times, then the authentication service shall lock the user account for 15 minutes.
+
+Where two-factor authentication is enabled, the system shall request a verification code.
+
+The system shall encrypt all stored passwords.
+
+While the user is inactive for 10 minutes, the system shall log out the user.
+
+As a visitor, I want to register with my e-mail address, so that I receive news about events.
+
+While the user is logged in, when the user changes the password, the system shall send a notification e-mail.

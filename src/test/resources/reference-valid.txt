@@ -1,0 +1,88 @@
+# Reference set for objective O-1: 40 valid requirements covering all EARS patterns and user stories.
+
+# --- ubiquitous ---
+The system shall encrypt all stored passwords.
+
+The library system shall record every loan.
+
+The mobile app shall support English and Turkish.
+
+The backup service shall create a backup every 24 hours.
+
+The system shall limit usernames to at most 20 characters.
+
+# --- event-driven ---
+When the user clicks Save, the system shall store the document.
+
+When the user requests a password reset, the system shall send a reset link to the registered e-mail address.
+
+When the customer submits the order form, the shop shall display an order confirmation and send an invoice.
+
+When the student enters a course code, the registration system shall display the course details.
+
+When a payment is completed, the shop shall generate an invoice.
+
+When the temperature reaches 90 °C, the controller shall open the cooling valve and sound the alarm.
+
+When the user uploads a file, the system shall scan the file within 5 seconds.
+
+When three consecutive login attempts fail, the system shall lock the account for 15 minutes.
+
+# --- state-driven ---
+While the user is logged in, the system shall refresh the session token every 5 minutes.
+
+While the battery level is below 20%, the device shall display a low battery warning.
+
+While the door is open, the elevator shall not move.
+
+While maintenance mode is active, the server shall reject new connections.
+
+While the user is inactive for 10 minutes, the system shall log out the user.
+
+# --- unwanted behavior ---
+If the user enters an invalid password three times, then the authentication service shall lock the user account for 15 minutes.
+
+If the payment is declined, then the shop shall display an error message.
+
+If the network connection is lost, then the app shall save the draft locally.
+
+If the uploaded file exceeds 10 MB, then the system shall reject the file and inform the user.
+
+If the sensor does not respond within 30 seconds, then the controller shall raise an alarm.
+
+If a borrowed book is overdue, then the library system shall calculate a fine.
+
+# --- optional feature ---
+Where two-factor authentication is enabled, the system shall request a verification code.
+
+Where the premium package is installed, the system shall allow the user to export reports as PDF files.
+
+Where dark mode is supported, the app shall follow the theme of the operating system.
+
+Where a rain sensor is installed, the greenhouse controller shall close the roof.
+
+# --- complex ---
+While the user is logged in, when the user submits the payment form, the shop shall process the payment.
+
+While the user is logged in, when the user submits the payment form, if the card is declined, then the shop shall display an error message and keep the shopping cart.
+
+Where e-mail notification is enabled, when a task is overdue, the task manager shall notify the assigned member.
+
+While the irrigation pump is running, if the soil moisture exceeds 80%, then the controller shall stop the pump.
+
+# --- user stories ---
+As a registered user, I want to log in with my e-mail and password, so that I can access my dashboard.
+
+As an administrator, I want to disable user accounts, so that former employees cannot access the system.
+
+As a customer, I want to upload up to 5 photos, so that I can show my product.
+
+As a student, I want to search for a course by its code, so that I find the course quickly.
+
+As a librarian, I want a monthly report, so that I know which books are popular.
+
+As a visitor, I want to register with my e-mail address, so that I receive news about events.
+
+As a project manager, I want to assign tasks to team members, so that everyone knows their responsibilities.
+
+As a patient, I want to be notified when my appointment changes, so that I do not miss it.

@@ -1,0 +1,9 @@
+# User stories: As a <role>, I want <capability>, so that <benefit>.
+
+As a registered user, I want to log in with my e-mail and password, so that I can access my dashboard.
+
+As a student, I want to search for a course by its code, so that I find the course quickly.
+
+As a customer, I want to upload up to 5 photos, so that I can show my product.
+
+As a project manager, I want to assign tasks to team members, so that everyone knows their responsibilities.

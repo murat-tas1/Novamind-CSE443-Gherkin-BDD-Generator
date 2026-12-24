@@ -1,0 +1,13 @@
+# One requirement for each EARS pattern.
+
+The system shall encrypt all stored passwords.
+
+When the customer submits the order form, the shop shall display an order confirmation within 2 seconds.
+
+While the battery level is below 20%, the device shall display a low battery warning.
+
+If the uploaded file exceeds 10 MB, then the system shall reject the file and inform the user.
+
+Where a rain sensor is installed, the greenhouse controller shall close the roof.
+
+While the user is logged in, when the user submits the payment form, if the card is declined, then the shop shall display an error message and keep the shopping cart.

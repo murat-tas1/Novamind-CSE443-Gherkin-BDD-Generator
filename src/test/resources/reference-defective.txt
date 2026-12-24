@@ -1,0 +1,61 @@
+# Reference set for objective O-3: 20 defective requirements. The comment names the expected error code.
+
+# UNSUPPORTED_FORMAT
+Login should be fast and nice.
+
+# UNSUPPORTED_FORMAT
+Password reset
+
+# UNSUPPORTED_FORMAT
+The system must be secure.
+
+# SYNTAX_ERROR
+When the user clicks Save, the system stores the document.
+
+# SYNTAX_ERROR
+When the user clicks Save, the system should store the document.
+
+# SYNTAX_ERROR
+When the user clicks Save the system shall store the document.
+
+# SYNTAX_ERROR
+When , the system shall store the document.
+
+# SYNTAX_ERROR
+If , then the system shall display an error message.
+
+# SYNTAX_ERROR
+The system shall store the document. The system shall print the document.
+
+# SYNTAX_ERROR
+As a user, the application must be fast.
+
+# SYNTAX_ERROR
+As a user, I want to log in, I want to log out, so that I can work.
+
+# INCOMPLETE_EXPECTED_BEHAVIOR
+When the user clicks Save, the system shall.
+
+# INCOMPLETE_EXPECTED_BEHAVIOR
+While the user is logged in, the system shall .
+
+# INCOMPLETE_EXPECTED_BEHAVIOR
+As a user, I want to search for a book.
+
+# INCOMPLETE_EXPECTED_BEHAVIOR
+As a user, I want to search for a book, so that .
+
+# MISSING_ACTOR
+When the user clicks Save, shall store the document.
+
+# MISSING_ACTOR
+As a , I want to log in, so that I can access my dashboard.
+
+# MISSING_ACTION
+The system shall quickly.
+
+# MISSING_ACTION
+When the user clicks Save, the system shall the document.
+
+# MISSING_ACTION
+As a user, I want to , so that I can access my dashboard.
